@@ -1,0 +1,5 @@
+parcel_id,owner,area_sqm,issue
+POO2,,300,missing value
+POO3,Anu,-50,duplicate parcel_id
+POO3,Anu,400,duplicate parcel_id
+POO3,Anu,-50,invalid area
